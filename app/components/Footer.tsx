@@ -28,7 +28,7 @@ export default function Footer({ brand }: FooterProps) {
       </div>
 
       <p className="mt-8 text-xs opacity-80">
-        © {new Date().getFullYear()} {brand.name}. All rights reserved.
+    © 2026 {brand.name}. All rights reserved.
       </p>
     </footer>
   );
